@@ -1,18 +1,10 @@
-# Python
-__pycache__/
-*.py[cod]
-
-# Virtual environment
 .venv/
 venv/
-
-# MkDocs
+__pycache__/
+*.py[cod]
 site/
-
-# IDE
-.vscode/
-.idea/
-
-# OS
+.env
+.env.*
+!.env.example
 .DS_Store
 Thumbs.db

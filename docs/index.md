@@ -1,11 +1,23 @@
-# Welcome to TechVault
+# TechVault
 
-Your personal technical knowledge hub.
+Welcome to **TechVault**, a practical knowledge base for software engineering, integration, APIs, messaging, cloud-native technologies and developer tools.
 
-Use the navigation to explore technology guides, practical examples, troubleshooting notes, and interview preparation.
+Browse the documentation by technology using the expandable navigation sidebar.
 
-## Technology guides
+## Explore the knowledge base
 
-- [Apache Camel](apache-camel/index.md) — integration framework fundamentals and hands-on examples.
+- [Apache Kafka](Kafka/index.md)
+- [Confluent Kafka](ConfluentKafka/index.md)
+- [Java & Spring Boot](Java-Spring-Boot/index.md)
+- [webMethods](webMethods/index.md)
+- [Docker & Kubernetes](Docker/index.md)
+- [Apigee](Apigee/index.md)
+- [Elastic Stack](ELK-Stack/index.md)
+- [Git & GitHub](GitHub/index.md)
+- [Apache JMeter](JMeter/index.md)
+- [Okta](OKTA/index.md)
+- [AmGI Kafka Enablement](AmGIKafkaEnablement/index.md)
 
-> **About this knowledge base:** Keep examples generic and reusable. Do not publish employer-confidential information, credentials, customer data, or internal architecture.
+## About TechVault
+
+TechVault is maintained as Markdown documentation so it can be edited locally in VS Code or through browser-based GitHub and Pages CMS workflows.
