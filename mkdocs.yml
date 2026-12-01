@@ -1,0 +1,25 @@
+site_name: My Docs
+# Merge this nav section into your existing mkdocs.yml.
+# Do not replace your existing configuration unless you intend to.
+
+nav:
+  - Home: index.md
+  - Apache Camel:
+      - Overview: apache-camel/index.md
+      - Getting Started:
+          - Start Here: apache-camel/getting-started/index.md
+          - What is Apache Camel?: apache-camel/getting-started/what-is-apache-camel.md
+          - Prerequisites: apache-camel/getting-started/prerequisites.md
+          - Install Camel CLI: apache-camel/getting-started/install-camel-cli.md
+          - Your First Route: apache-camel/getting-started/first-route.md
+      - Core Concepts:
+          - Core Concepts Overview: apache-camel/core-concepts/index.md
+          - Routes and Endpoints: apache-camel/core-concepts/routes-and-endpoints.md
+          - Exchange and Message: apache-camel/core-concepts/exchange-and-message.md
+          - Components and Processors: apache-camel/core-concepts/components-and-processors.md
+      - Route Development:
+          - Java DSL: apache-camel/route-development/java-dsl.md
+          - YAML DSL: apache-camel/route-development/yaml-dsl.md
+      - Error Handling: apache-camel/error-handling/index.md
+      - Interview Preparation: apache-camel/interview-preparation/index.md
+
