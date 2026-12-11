@@ -1,36 +1,37 @@
-# TechVault – Apache Camel starter documentation
+# TechVault
 
-This starter pack adds an Apache Camel learning section to an existing MkDocs project.
+Personal technical knowledge base built with [Material for MkDocs](https://squidfunnel.github.io/mkdocs-material/) and hosted on Vercel: https://my-documentation-two.vercel.app/
 
-## Add it to your project
+## Run locally
 
-1. Back up your existing `mkdocs.yml`.
-2. Extract the `docs/apache-camel/` folder into your existing project's `docs/` folder.
-3. Open `mkdocs.yml.example` and merge its `nav` entries into your existing `mkdocs.yml`.
-4. If you do not already have the Material theme installed:
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+mkdocs serve                     # http://127.0.0.1:8000
+mkdocs build --strict            # must pass before you push
+```
 
-   ```powershell
-   .\.venv\Scripts\Activate.ps1
-   pip install mkdocs-material
-   ```
+## Structure
 
-5. Run the documentation site:
+```
+docs/
+  index.md                 homepage (cards per technology)
+  <Technology>/index.md    overview page listing its topics
+  <Technology>/N-Title.md  numbered topic pages, images in <Technology>/images/
+mkdocs.yml                 navigation, theme, redirects
+```
 
-   ```powershell
-   mkdocs serve
-   ```
+Top-level tabs: **Messaging & Integration**, **Java & Spring Boot**, **Cloud & DevOps**, **APIs & Identity**.
 
-6. Open http://127.0.0.1:8000.
+## Adding or editing a page
 
-Do not replace your existing `mkdocs.yml` blindly: merge the navigation entries and keep your existing `site_name`, theme, plugins, and other settings.
+1. Create `docs/<Technology>/N-Short-Title.md` (hyphens, no spaces, no `&`, no parentheses).
+2. Start the file with a single `# Title` heading.
+3. Add it to `nav:` in `mkdocs.yml` and to the technology's `index.md`.
+4. If you rename or move a page, add the old path to `redirect_maps` so old links keep working.
+5. Run `mkdocs build --strict`; it fails on broken links and nav mistakes.
 
-## Apache Camel examples
+## Secrets
 
-The starter guide uses the official Camel CLI/JBang quick-start flow and includes both YAML DSL and Java DSL examples. The examples are educational starting points; check the component documentation for production configuration.
-
-## Source references
-
-- https://camel.apache.org/docs/
-- https://camel.apache.org/manual/camel-jbang-getting-started.html
-- https://camel.apache.org/manual/architecture.html
-- https://camel.apache.org/manual/dsl.html
+Never commit real credentials. `docs/ELK-Stack/Code/.env` is git-ignored; copy `.env.example` to `.env` and set your own values.

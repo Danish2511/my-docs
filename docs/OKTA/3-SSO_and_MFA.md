@@ -1,4 +1,4 @@
-### **Detailed Explanation of SSO, MFA, and Related Concepts**
+# Detailed Explanation of SSO, MFA, and Related Concepts
 
 Let’s break down **Single Sign-On (SSO)**, **Multi-Factor Authentication (MFA)**, and other related terms in a clear, easy-to-follow way with examples.
 

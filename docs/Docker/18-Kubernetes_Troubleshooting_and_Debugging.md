@@ -1,4 +1,4 @@
-# **Kubernetes Troubleshooting and Debugging**
+# Kubernetes Troubleshooting and Debugging
 
 ## **Concepts:**
 

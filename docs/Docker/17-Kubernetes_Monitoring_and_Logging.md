@@ -1,4 +1,4 @@
-# **Kubernetes Monitoring and Logging**
+# Kubernetes Monitoring and Logging
 
 ## **Concepts:**
 

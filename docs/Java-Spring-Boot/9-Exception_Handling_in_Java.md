@@ -1,4 +1,4 @@
-### **Day 9: Exception Handling in Java**
+# Day 9: Exception Handling in Java
 
 Today, we’ll learn about **exception handling**, which helps manage errors gracefully in Java programs. This is essential for writing robust and fault-tolerant applications.
 

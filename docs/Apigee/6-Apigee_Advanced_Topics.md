@@ -1,4 +1,4 @@
-### **Day 5: Advanced Topics in Apigee**
+# Day 5: Advanced Topics in Apigee
 
 Today, we’ll dive into **shared flows**, **flow variables**, and **rate limiting**, which are essential for building scalable, maintainable, and efficient API solutions.
 

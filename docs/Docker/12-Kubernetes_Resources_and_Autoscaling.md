@@ -1,4 +1,4 @@
-# **Kubernetes Resources and Autoscaling**
+# Kubernetes Resources and Autoscaling
 
 ## **Concepts:**
 

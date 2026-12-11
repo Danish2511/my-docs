@@ -1,4 +1,4 @@
-# **Advanced JMeter Topics: Distributed Testing and CI/CD Integration**
+# Advanced JMeter Topics: Distributed Testing and CI/CD Integration
 
 ## **Concepts:**
 

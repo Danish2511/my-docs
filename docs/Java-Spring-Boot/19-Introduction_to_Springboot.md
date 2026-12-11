@@ -1,4 +1,4 @@
-### **Day 22: Introduction to Spring Boot and Setting Up a Basic Application**
+# Day 22: Introduction to Spring Boot and Setting Up a Basic Application
 
 Today, we’ll explore **Spring Boot**, a framework built on top of the Spring Framework to simplify the development of Java applications. You’ll learn about its features, how it works, and how to create your first Spring Boot application.
 

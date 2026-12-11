@@ -1,4 +1,4 @@
-# **Docker Networking**
+# Docker Networking
 
 ## **Concepts:**
 

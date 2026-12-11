@@ -1,4 +1,4 @@
-### **Day 9: Advanced API Design with Apigee**
+# Day 9: Advanced API Design with Apigee
 
 Today, we’ll focus on advanced API design principles and Apigee features to enhance scalability, maintainability, and usability of your APIs. Topics include shared flows, conditional flows, and modular design.
 

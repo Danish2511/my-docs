@@ -1,4 +1,4 @@
-### **Day 6: Object-Oriented Programming (OOP) Principles in Java**
+# Day 6: Object-Oriented Programming (OOP) Principles in Java
 
 Today, we’ll explore the core principles of OOP: **Inheritance**, **Polymorphism**, **Abstraction**, and **Encapsulation**, continuing from where we left off. We’ll implement examples and practice each concept.
 

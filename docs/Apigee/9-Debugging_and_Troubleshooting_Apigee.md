@@ -1,4 +1,4 @@
-### **Day 8: Debugging and Troubleshooting in Apigee**
+# Day 8: Debugging and Troubleshooting in Apigee
 
 Debugging and troubleshooting are essential for maintaining reliable APIs. Today, we’ll explore tools and techniques to identify and fix issues in Apigee proxies.
 

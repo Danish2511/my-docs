@@ -1,4 +1,4 @@
-# **Introduction to the Publish-and-Subscribe Model**
+# Introduction to the Publish-and-Subscribe Model
 
 The publish-and-subscribe (pub-sub) model is a communication pattern where information is shared anonymously through a message broker. It works like a bulletin board:
 

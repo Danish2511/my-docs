@@ -1,4 +1,4 @@
-# **Kubernetes StatefulSets and Persistent Storage**
+# Kubernetes StatefulSets and Persistent Storage
 
 ## **Concepts:**
 

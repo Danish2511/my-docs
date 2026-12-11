@@ -1,4 +1,4 @@
-### **Day 21: Introduction to Spring Framework and Dependency Injection**
+# Day 21: Introduction to Spring Framework and Dependency Injection
 
 Today, we’ll begin our journey into **Spring Framework** and **Spring Boot** by understanding the core concepts of the Spring Framework. You’ll learn about **Dependency Injection (DI)** and how Spring simplifies application development.
 

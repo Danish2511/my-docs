@@ -62,13 +62,13 @@ Include the following file structure:
 ```
 
 ### Add Content to the `.env` File
-[docker-compose.yaml](./kafka-ui.yaml) - Click here to view docker-compose file.
+[docker-compose.yml](../Code/docker-compose.yml) - Click here to view docker-compose file.
 
 ---
 
 ## **Chapter 3: Configure Docker Compose**
 
-[docker-compose.yaml](./kafka-ui.yaml) - Click here to view docker-compose file.
+[docker-compose.yml](../Code/docker-compose.yml) - Click here to view docker-compose file.
 
 ---
 

@@ -1,4 +1,4 @@
-### **Day 17: Java Generics**
+# Day 17: Java Generics
 
 Today, we’ll learn about **Generics** in Java, a feature that allows us to write flexible, type-safe, and reusable code. Generics enable you to define classes, methods, and interfaces that operate on types specified by the user at compile time.
 

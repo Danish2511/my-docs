@@ -1,4 +1,4 @@
-### **Day 20: Java Streams and Functional Programming**
+# Day 20: Java Streams and Functional Programming
 
 Today, we’ll explore the **Stream API** and **Functional Programming** in Java. These modern features allow you to write concise, declarative, and efficient code for processing collections of data.
 

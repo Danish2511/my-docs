@@ -1,4 +1,4 @@
-### **Day 7: Monitoring and Analytics in Apigee**
+# Day 7: Monitoring and Analytics in Apigee
 
 Effective API management involves tracking performance, diagnosing issues, and understanding usage patterns. Apigee provides powerful tools for monitoring and analytics to achieve these goals.
 

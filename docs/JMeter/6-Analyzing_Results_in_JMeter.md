@@ -1,4 +1,4 @@
-# **Analyzing Results in JMeter**
+# Analyzing Results in JMeter
 
 ## **Concepts:**
 

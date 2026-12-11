@@ -1,4 +1,4 @@
-# **Introduction to Java and Basic Syntax**
+# Introduction to Java and Basic Syntax
 
 ## **What is Java?**
 

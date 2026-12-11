@@ -62,4 +62,4 @@ Below is a high-level view of how Confluent Kafka components work together:
 ---
 
 ### Next Steps
-To get started with Confluent Kafka, proceed to the [Setup](./3-.md) file, where you will find step-by-step instructions to install and configure your environment.
+To get started with Confluent Kafka, proceed to the [Setup](./3-Setup-WSL-Ubuntu.md) file, where you will find step-by-step instructions to install and configure your environment.

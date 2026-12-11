@@ -81,7 +81,7 @@ Kafka runs on Java, so you need to verify if JDK is installed and install it if 
      ```
 
 **Screenshot**:
-![Configuration Files](images/step3-config-files.png)
+> *Screenshot of the configuration files to be added.*
 _Caption: Screenshot showing the created `zookeeper-data` and `kafka-logs` directories in File Explorer or CMD `dir` output._
 
 --- -->

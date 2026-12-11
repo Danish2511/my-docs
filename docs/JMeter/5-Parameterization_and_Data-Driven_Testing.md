@@ -1,4 +1,4 @@
-# **Parameterization and Data-Driven Testing**
+# Parameterization and Data-Driven Testing
 
 ## **Concepts:**
 

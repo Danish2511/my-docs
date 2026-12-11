@@ -1,4 +1,4 @@
-### **Day 8: Java Collections Framework**
+# Day 8: Java Collections Framework
 
 Today, we’ll learn about the **Java Collections Framework**, which is used to store, retrieve, and manipulate data efficiently. Collections are essential for working with dynamic data structures like lists, sets, and maps.
 

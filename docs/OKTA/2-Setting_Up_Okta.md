@@ -1,4 +1,4 @@
-### Step 1: **Setting Up Okta - The Basics**
+# Step 1: Setting Up Okta - The Basics
 
 To understand and work with Okta, let’s start with its **setup process**. We’ll begin with the essentials: creating an Okta account, setting up users, and connecting an application.
 

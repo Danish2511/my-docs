@@ -1,4 +1,4 @@
-# **Introduction to Performance Testing and JMeter**
+# Introduction to Performance Testing and JMeter
 
 ## **Concepts:**
 

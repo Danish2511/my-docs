@@ -1,4 +1,4 @@
-# **Basic Elements in the Publish-and-Subscribe Model**
+# Basic Elements in the Publish-and-Subscribe Model
 
 This section provides an overview of the fundamental building blocks used in an integration solution built on the publish-and-subscribe model.
 

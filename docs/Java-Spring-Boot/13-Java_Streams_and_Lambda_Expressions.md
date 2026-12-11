@@ -1,4 +1,4 @@
-### **Day 13: Java Streams and Lambda Expressions**
+# Day 13: Java Streams and Lambda Expressions
 
 Today, we’ll explore **Java Streams** and **Lambda Expressions**, two powerful features introduced in Java 8. These tools simplify working with data by enabling functional-style operations on collections and other data sources.
 

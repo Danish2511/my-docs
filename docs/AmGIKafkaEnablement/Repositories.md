@@ -1,4 +1,4 @@
-# **UM to Kafka Migration**
+# UM to Kafka Migration
 
 ## 1. **[integration-artifacts](https://github.com/AmwayCommon/integration-artifacts)** (Contact Canonical Team)
 

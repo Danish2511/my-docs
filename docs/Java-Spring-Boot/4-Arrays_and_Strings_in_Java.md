@@ -1,4 +1,4 @@
-### **Day 4: Arrays and Strings in Java**
+# Day 4: Arrays and Strings in Java
 
 Today, we’ll explore **arrays** and **strings**, essential concepts for handling collections of data and text manipulation in Java.
 

@@ -1,4 +1,4 @@
-### **Day 10: File Handling in Java**
+# Day 10: File Handling in Java
 
 Today, we will focus on **File Handling** in Java, which enables reading from and writing to files. This is an essential skill for tasks like logging, data persistence, and interacting with external data sources.
 

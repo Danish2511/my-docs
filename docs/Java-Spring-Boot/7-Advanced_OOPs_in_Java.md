@@ -1,4 +1,4 @@
-### **Day 7: Advanced Object-Oriented Programming in Java**
+# Day 7: Advanced Object-Oriented Programming in Java
 
 Today, we’ll expand our knowledge of OOP by learning **composition**, **static keyword usage**, **final keyword**, and **nested classes**. These concepts strengthen your understanding of Java’s object-oriented nature.
 

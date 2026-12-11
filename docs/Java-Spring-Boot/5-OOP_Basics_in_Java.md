@@ -1,4 +1,4 @@
-### **Day 5: Object-Oriented Programming (OOP) Basics in Java**
+# Day 5: Object-Oriented Programming (OOP) Basics in Java
 
 Today, we’ll dive into the core principles of **Object-Oriented Programming (OOP)**, which is the foundation of Java. We’ll cover **classes**, **objects**, **methods**, and OOP principles like **encapsulation**.
 

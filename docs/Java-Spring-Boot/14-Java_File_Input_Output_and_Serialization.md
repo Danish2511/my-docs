@@ -1,4 +1,4 @@
-### **Day 14: Java File I/O and Serialization**
+# Day 14: Java File I/O and Serialization
 
 Today, we’ll focus on **Java File I/O** and **Serialization**, two essential concepts for reading, writing, and storing data. You'll learn how to interact with files, directories, and streams, and how to serialize and deserialize objects.
 

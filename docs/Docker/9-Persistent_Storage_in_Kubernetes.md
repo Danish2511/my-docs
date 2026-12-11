@@ -1,4 +1,4 @@
-# **Persistent Storage in Kubernetes**
+# Persistent Storage in Kubernetes
 
 ## **Concepts:**
 

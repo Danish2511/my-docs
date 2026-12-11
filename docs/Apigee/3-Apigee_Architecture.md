@@ -1,4 +1,4 @@
-### **Day 2: Understanding Apigee Architecture**
+# Day 2: Understanding Apigee Architecture
 
 ---
 

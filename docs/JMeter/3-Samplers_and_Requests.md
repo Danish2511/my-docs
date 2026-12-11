@@ -1,4 +1,4 @@
-# **Samplers and Requests**
+# Samplers and Requests
 
 ## **Concepts:**
 

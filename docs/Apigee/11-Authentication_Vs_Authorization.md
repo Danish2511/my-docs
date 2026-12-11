@@ -1,4 +1,4 @@
-### **Authentication and Authorization Simplified**
+# Authentication and Authorization Simplified
 
 Authentication and authorization are essential for securing APIs. Though often mentioned together, they serve different purposes:
 

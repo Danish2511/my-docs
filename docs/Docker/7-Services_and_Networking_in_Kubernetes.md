@@ -1,4 +1,4 @@
-# **Services and Networking in Kubernetes**
+# Services and Networking in Kubernetes
 
 ## **Concepts:**
 

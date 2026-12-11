@@ -1,3 +1,5 @@
+# Flow Service Steps
+
 ### **1. What is a Flow Service?**
 **Answer:**
 A **Flow Service** is a service written in the webMethods flow language. It encapsulates a sequence of services within a single service and manages the flow of data among them. Flow services can invoke other services, including built-in services, adapter services, and web services.
@@ -180,7 +182,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# BRANCH Step:
+## BRANCH Step:
 
 1. What is the purpose of the Evaluate Labels property in a BRANCH step?
 
@@ -212,7 +214,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# REPEAT Step:
+## REPEAT Step:
 
 1. What happens if the Count property is set to 0 in a REPEAT step?
 
@@ -246,7 +248,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# SEQUENCE Step:
+## SEQUENCE Step:
 
 1. What is the default value of the Exit on property in a SEQUENCE step?
 
@@ -278,7 +280,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# LOOP Step:
+## LOOP Step:
 
 1. What happens if the Input Array specified in the LOOP step is null or empty?
 
@@ -308,7 +310,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 - **Answer:** The Loop Index Variable holds the current iteration index, allowing you to reference the position of the current element. This can be useful for logging, conditional logic, or when working with multiple arrays in parallel.
 
-# EXIT Step:
+## EXIT Step:
 
 1. What is the effect of setting the Exit from property to $flow in an EXIT step?
 
@@ -340,7 +342,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# MAP Step:
+## MAP Step:
 
 1. What is the purpose of the MAP step in webMethods?
 
@@ -372,7 +374,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# INVOKE Step:
+## INVOKE Step:
 
 1. What is the purpose of the INVOKE step in webMethods?
 
@@ -404,7 +406,7 @@ The **LOOP** step repeats a sequence of steps for each element in an array.
 
 ---
 
-# TRY, CATCH, and FINALLY Steps:
+## TRY, CATCH, and FINALLY Steps:
 
 1. What is the purpose of the TRY step in webMethods Flow Services?
 

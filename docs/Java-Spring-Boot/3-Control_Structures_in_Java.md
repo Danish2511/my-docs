@@ -1,4 +1,4 @@
-# **Control Structures in Java**
+# Control Structures in Java
 
 Today, we’ll learn how to control the flow of execution in a Java program using **conditional statements** and **loops**.
 

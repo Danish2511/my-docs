@@ -1,4 +1,4 @@
-# **What is Okta?**
+# What is Okta?
 
 Okta is an **Identity and Access Management (IAM)** platform that helps organizations manage user authentication, authorization, and identity. It provides secure access to applications, APIs, and devices while ensuring the right users have the correct permissions.
 

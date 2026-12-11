@@ -1,3 +1,5 @@
+# AmGI Kafka Enablement: APAC (SEA) Example
+
 ![Alt text](images/diagram.png)
 
 ### 1. Here We will be focusing on the APAC (SEA) region, so we will be working with APAC.

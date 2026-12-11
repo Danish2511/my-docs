@@ -1,4 +1,4 @@
-# **Dockerfile Basics**
+# Dockerfile Basics
 
 ## **Concepts:**
 

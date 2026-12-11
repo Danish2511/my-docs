@@ -1,4 +1,4 @@
-### **Day 4: Working with Policies in Apigee**
+# Day 4: Working with Policies in Apigee
 
 ---
 

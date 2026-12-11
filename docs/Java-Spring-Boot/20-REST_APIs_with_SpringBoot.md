@@ -1,4 +1,4 @@
-### **Day 23: Building REST APIs with Spring Boot**
+# Day 23: Building REST APIs with Spring Boot
 
 Today, we’ll dive deeper into **Spring Boot REST APIs**. You’ll learn how to create endpoints, handle HTTP requests, return JSON responses, and use path variables and query parameters. This lesson will include practical examples and exercises to solidify your understanding.
 

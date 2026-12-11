@@ -1,4 +1,4 @@
-# **Docker Images and Containers**
+# Docker Images and Containers
 
 ## **Concepts:**
 - **What Are Docker Images?**

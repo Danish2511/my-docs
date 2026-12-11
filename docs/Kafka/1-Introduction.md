@@ -1,4 +1,4 @@
-# **Introduction to Apache Kafka**
+# Introduction to Apache Kafka
 
 ---
 

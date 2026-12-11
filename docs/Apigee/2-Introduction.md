@@ -1,4 +1,4 @@
-Great! Let's begin with **Day 1: Introduction to Apigee and API Management**.
+# Day 1: Introduction to Apigee and API Management
 
 ---
 

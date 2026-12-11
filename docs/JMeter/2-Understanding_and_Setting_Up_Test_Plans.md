@@ -1,4 +1,4 @@
-# **Understanding and Setting Up Test Plans**
+# Understanding and Setting Up Test Plans
 
 ## **Concepts:**
 

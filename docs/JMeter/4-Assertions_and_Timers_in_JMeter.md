@@ -1,4 +1,4 @@
-# **Assertions and Timers in JMeter**
+# Assertions and Timers in JMeter
 
 ## **Concepts:**
 

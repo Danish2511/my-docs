@@ -5,8 +5,7 @@ Kafka fundamentals, installation, Confluent notes, interview questions and Flink
 ## Contents
 
 - [Introduction to Apache Kafka](1-Introduction.md)
-- [1. What is Apache Kafka?](1.md)
-- [Kafka Installation and Setup Guide on Windows](2-Installation-Guide.md)
-- [Setup: Installing and Configuring Confluent Kafka on WSL Ubuntu](Confluent.md)
-- [✅ Goal](FlinkSQL.md)
-- [Basic Kafka Interview Questions](Q%26A.md)
+- [Core Concepts Explained Simply](1a-Core-Concepts-Simplified.md)
+- [Installation on Windows](2-Installation-Guide.md)
+- [Processing Events with Flink SQL](3-Flink-SQL.md)
+- [Interview Questions](Q-and-A.md)

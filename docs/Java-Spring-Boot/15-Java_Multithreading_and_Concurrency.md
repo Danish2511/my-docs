@@ -1,4 +1,4 @@
-### **Day 15: Java Multithreading and Concurrency**
+# Day 15: Java Multithreading and Concurrency
 
 Today, we’ll explore **Java Multithreading**, which allows programs to execute multiple tasks concurrently. You’ll learn how to create and manage threads, work with thread synchronization, and use concurrency utilities.
 

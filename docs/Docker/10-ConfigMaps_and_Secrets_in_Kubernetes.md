@@ -1,4 +1,4 @@
-# **ConfigMaps and Secrets in Kubernetes**
+# ConfigMaps and Secrets in Kubernetes
 
 ## **Concepts:**
 

@@ -1,4 +1,4 @@
-### **Day 12: Advanced Java Collections**
+# Day 12: Advanced Java Collections
 
 Today, we’ll explore more advanced topics in the **Java Collections Framework**, such as `LinkedList`, `TreeSet`, `PriorityQueue`, and iterators. These data structures are essential for handling complex scenarios like sorting, prioritization, and hierarchical organization.
 

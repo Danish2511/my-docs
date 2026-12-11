@@ -1,4 +1,4 @@
-### **Day 6: Securing APIs with OAuth and API Keys**
+# Day 6: Securing APIs with OAuth and API Keys
 
 Securing APIs is a crucial part of API management. Today, we’ll focus on implementing security mechanisms using **OAuth 2.0** and **API keys** in Apigee.
 

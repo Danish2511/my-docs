@@ -1,4 +1,4 @@
-### **Day 3: Creating Your First API Proxy**
+# Day 3: Creating Your First API Proxy
 
 ---
 

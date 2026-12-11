@@ -1,4 +1,4 @@
-# **Scaling Applications with Deployments and Rolling Updates**
+# Scaling Applications with Deployments and Rolling Updates
 
 ## **Concepts:**
 

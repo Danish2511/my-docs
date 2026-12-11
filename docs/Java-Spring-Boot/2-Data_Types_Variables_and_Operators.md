@@ -1,4 +1,4 @@
-# **Data Types, Variables, and Operators**
+# Data Types, Variables, and Operators
 
 Today, we’ll cover the foundation of Java programming: **data types**, **variables**, and **operators**.
 

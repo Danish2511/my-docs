@@ -1,4 +1,6 @@
-### **1. What are TRY, CATCH, and FINALLY Steps?**
+# Exception Handling: TRY, CATCH and FINALLY
+
+## 1. What are TRY, CATCH, and FINALLY Steps?
 **Answer:**
 The **TRY**, **CATCH**, and **FINALLY** steps are used in webMethods flow services to handle failures and ensure proper cleanup.
 
