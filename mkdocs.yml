@@ -1,4 +1,4 @@
-site_name: TechVault
+site_name: My Documentation
 site_url: https://my-documentation-two.vercel.app/
 site_description: A practical technical knowledge base for software engineers
 repo_url: https://github.com/Danish2511/my-docs
@@ -39,9 +39,6 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-
-extra_css:
-  - stylesheets/extra.css
 
 plugins:
   - search
