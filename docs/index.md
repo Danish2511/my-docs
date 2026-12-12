@@ -6,53 +6,31 @@ hide:
 
 # TechVault
 
-A personal, searchable knowledge base for the technologies I work with: integration, messaging, APIs, cloud-native tooling and Java.
-
-Press ++slash++ or click the search box to jump to any topic.
+<p class="tv-sub">My personal knowledge base for integration, messaging, APIs, cloud and Java. Pick a topic below, or press <kbd>/</kbd> to search.</p>
 
 ### Messaging & Integration
 
 <div class="grid cards" markdown>
 
--   :simple-apachekafka:{ .lg .middle } __Apache Kafka__
-
-    ---
+-   :simple-apachekafka:{ .lg .middle } **[Apache Kafka](Kafka/index.md)**
 
     Event streaming: concepts, install, Flink SQL, interview Q&A
 
-    [:octicons-arrow-right-24: Open](Kafka/index.md)
-
--   :material-source-branch:{ .lg .middle } __Confluent Kafka__
-
-    ---
+-   :material-source-branch:{ .lg .middle } **[Confluent Kafka](ConfluentKafka/index.md)**
 
     Confluent Platform setup, CLI cheat sheet, Schema Registry, Kafka UI
 
-    [:octicons-arrow-right-24: Open](ConfluentKafka/index.md)
-
--   :material-lan-connect:{ .lg .middle } __webMethods__
-
-    ---
+-   :material-lan-connect:{ .lg .middle } **[webMethods](webMethods/index.md)**
 
     Integration Server, Universal Messaging, file polling, interview prep
 
-    [:octicons-arrow-right-24: Open](webMethods/index.md)
-
--   :simple-apache:{ .lg .middle } __Apache Camel__
-
-    ---
+-   :simple-apache:{ .lg .middle } **[Apache Camel](apache-camel/index.md)**
 
     Routes, endpoints, DSLs, error handling: a guided learning path
 
-    [:octicons-arrow-right-24: Open](apache-camel/index.md)
-
--   :material-swap-horizontal:{ .lg .middle } __AmGI Kafka Enablement__
-
-    ---
+-   :material-swap-horizontal:{ .lg .middle } **[AmGI Kafka Enablement](AmGIKafkaEnablement/index.md)**
 
     UM to Kafka migration notes and the APAC example
-
-    [:octicons-arrow-right-24: Open](AmGIKafkaEnablement/index.md)
 
 </div>
 
@@ -60,13 +38,9 @@ Press ++slash++ or click the search box to jump to any topic.
 
 <div class="grid cards" markdown>
 
--   :fontawesome-brands-java:{ .lg .middle } __Java & Spring Boot__
-
-    ---
+-   :fontawesome-brands-java:{ .lg .middle } **[Java & Spring Boot](Java-Spring-Boot/index.md)**
 
     Day-by-day Java fundamentals through Spring Boot REST APIs
-
-    [:octicons-arrow-right-24: Open](Java-Spring-Boot/index.md)
 
 </div>
 
@@ -74,37 +48,21 @@ Press ++slash++ or click the search box to jump to any topic.
 
 <div class="grid cards" markdown>
 
--   :simple-kubernetes:{ .lg .middle } __Docker & Kubernetes__
-
-    ---
+-   :simple-kubernetes:{ .lg .middle } **[Docker & Kubernetes](Docker/index.md)**
 
     Containers, Compose, Kubernetes workloads, networking, security, Helm
 
-    [:octicons-arrow-right-24: Open](Docker/index.md)
-
--   :simple-elasticsearch:{ .lg .middle } __Elastic Stack__
-
-    ---
+-   :simple-elasticsearch:{ .lg .middle } **[Elastic Stack](ELK-Stack/index.md)**
 
     Elasticsearch, Kibana, Logstash and a Docker Compose setup
 
-    [:octicons-arrow-right-24: Open](ELK-Stack/index.md)
-
--   :simple-apachejmeter:{ .lg .middle } __Apache JMeter__
-
-    ---
+-   :simple-apachejmeter:{ .lg .middle } **[Apache JMeter](JMeter/index.md)**
 
     Performance testing from first test plan to distributed CI/CD runs
 
-    [:octicons-arrow-right-24: Open](JMeter/index.md)
-
--   :simple-git:{ .lg .middle } __Git & GitHub__
-
-    ---
+-   :simple-git:{ .lg .middle } **[Git & GitHub](GitHub/index.md)**
 
     Version control basics, core commands and GitHub
-
-    [:octicons-arrow-right-24: Open](GitHub/index.md)
 
 </div>
 
@@ -112,26 +70,13 @@ Press ++slash++ or click the search box to jump to any topic.
 
 <div class="grid cards" markdown>
 
--   :simple-googlecloud:{ .lg .middle } __Apigee__
-
-    ---
+-   :simple-googlecloud:{ .lg .middle } **[Apigee](Apigee/index.md)**
 
     API management: proxies, policies, security, analytics, debugging
 
-    [:octicons-arrow-right-24: Open](Apigee/index.md)
-
--   :simple-okta:{ .lg .middle } __Okta__
-
-    ---
+-   :simple-okta:{ .lg .middle } **[Okta](OKTA/index.md)**
 
     Identity, SSO and MFA fundamentals
 
-    [:octicons-arrow-right-24: Open](OKTA/index.md)
-
 </div>
 
-## How to use this site
-
-- Each technology has an **Overview** page listing its topics in reading order.
-- Pages marked *(coming soon)* are placeholders to be filled in.
-- Use the top tabs to switch between areas and the left sidebar to move within one.

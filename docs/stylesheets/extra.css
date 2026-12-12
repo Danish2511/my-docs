@@ -1,0 +1,53 @@
+/* TechVault: small, calm tweaks on top of Material */
+:root {
+  --md-primary-fg-color: #b56c3f;
+}
+
+/* Home page */
+.tv-sub {
+  font-size: 1.05rem;
+  opacity: .8;
+  max-width: 40rem;
+  margin-bottom: 2rem;
+}
+.md-content h1 { font-weight: 700; letter-spacing: -.01em; }
+.md-typeset h3 {
+  margin-top: 2.2rem;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  opacity: .65;
+}
+
+/* Cards: compact, whole card is clickable */
+.md-typeset .grid.cards > ul {
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: .8rem;
+}
+.md-typeset .grid.cards > ul > li {
+  position: relative;
+  padding: .9rem 1rem;
+  border-radius: .7rem;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .14);
+}
+.md-typeset .grid.cards > ul > li > p { margin: .2rem 0; }
+.md-typeset .grid.cards > ul > li > p:last-child {
+  font-size: .78rem;
+  opacity: .72;
+}
+.md-typeset .grid.cards a { text-decoration: none; }
+.md-typeset .grid.cards a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* Reading comfort */
+.md-typeset { font-size: .78rem; line-height: 1.7; }
+.md-typeset pre > code { border-radius: .5rem; }

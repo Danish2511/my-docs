@@ -2,17 +2,13 @@ site_name: TechVault
 site_url: https://my-documentation-two.vercel.app/
 site_description: A practical technical knowledge base for software engineers
 repo_url: https://github.com/Danish2511/my-docs
-edit_uri: edit/main/docs/
 
 theme:
   name: material
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
     - navigation.indexes
     - navigation.instant
-    - navigation.instant.progress
     - navigation.tracking
     - navigation.path
     - navigation.top
@@ -21,10 +17,11 @@ theme:
     - content.code.copy
     - content.code.annotate
     - content.tabs.link
-    - content.action.edit
     - search.suggest
     - search.highlight
-    - search.share
+  font:
+    text: Inter
+    code: JetBrains Mono
   icon:
     repo: fontawesome/brands/github
   palette:
@@ -42,6 +39,9 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
 
 plugins:
   - search
