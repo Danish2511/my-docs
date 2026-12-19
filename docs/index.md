@@ -1,81 +1,53 @@
 ---
-title: My Documentation
+title: TechVault
 hide:
   - toc
 ---
 
 # TechVault
 
-<p class="tv-sub">My personal knowledge base for integration, messaging, APIs, cloud and Java. Pick a topic below, or press <kbd>/</kbd> to search.</p>
-
-### Messaging & Integration
+<p class="tv-sub">Apache Camel, from scratch to production. Follow the path in order, or jump to what you need. Press <kbd>/</kbd> to search.</p>
 
 <div class="grid cards" markdown>
 
-- :simple-apachekafka:{ .lg .middle } **[Apache Kafka](Kafka/index.md)**
+-   :material-rocket-launch:{ .lg .middle } **[Start Here](apache-camel/index.md)**
 
-  Event streaming: concepts, install, Flink SQL, interview Q&A
+    The learning path and what you need first
 
-- :material-source-branch:{ .lg .middle } **[Confluent Kafka](ConfluentKafka/index.md)**
+-   :material-flag-checkered:{ .lg .middle } **[Getting Started](apache-camel/getting-started/index.md)**
 
-  Confluent Platform setup, CLI cheat sheet, Schema Registry, Kafka UI
+    Install Java and the Camel CLI, run your first route
 
-- :material-lan-connect:{ .lg .middle } **[webMethods](webMethods/index.md)**
+-   :material-cube-outline:{ .lg .middle } **[Core Concepts](apache-camel/core-concepts/index.md)**
 
-  Integration Server, Universal Messaging, file polling, interview prep
+    Routes, endpoints, exchanges, Simple language, EIPs
 
-- :simple-apache:{ .lg .middle } **[Apache Camel](apache-camel/index.md)**
+-   :material-code-braces:{ .lg .middle } **[Building Routes](apache-camel/route-development/index.md)**
 
-  Routes, endpoints, DSLs, error handling: a guided learning path
+    Java DSL and YAML DSL side by side
 
-- :material-swap-horizontal:{ .lg .middle } **[AmGI Kafka Enablement](AmGIKafkaEnablement/index.md)**
+-   :material-puzzle-outline:{ .lg .middle } **[Components](apache-camel/components/index.md)**
 
-  UM to Kafka migration notes and the APAC example
+    Files, SFTP, HTTP and REST, Kafka, SQL
 
-</div>
+-   :material-shield-check-outline:{ .lg .middle } **[Error Handling](apache-camel/error-handling/index.md)**
 
-### Java & Spring Boot
+    Retries, dead letter channel, `onException`
 
-<div class="grid cards" markdown>
+-   :material-test-tube:{ .lg .middle } **[Testing Routes](apache-camel/testing/index.md)**
 
-- :fontawesome-brands-java:{ .lg .middle } **[Java & Spring Boot](Java-Spring-Boot/index.md)**
+    Mocks, `AdviceWith`, Spring Boot tests
 
-  Day-by-day Java fundamentals through Spring Boot REST APIs
+-   :material-hammer-wrench:{ .lg .middle } **[Real Project](apache-camel/projects/index.md)**
 
-</div>
+    An order-integration service, end to end
 
-### Cloud & DevOps
+-   :material-docker:{ .lg .middle } **[Production](apache-camel/deployment/index.md)**
 
-<div class="grid cards" markdown>
+    Docker, Kubernetes (AKS), monitoring
 
-- :simple-kubernetes:{ .lg .middle } **[Docker & Kubernetes](Docker/index.md)**
+-   :material-book-open-variant:{ .lg .middle } **[Reference](apache-camel/reference/cheat-sheet.md)**
 
-  Containers, Compose, Kubernetes workloads, networking, security, Helm
-
-- :simple-elasticsearch:{ .lg .middle } **[Elastic Stack](ELK-Stack/index.md)**
-
-  Elasticsearch, Kibana, Logstash and a Docker Compose setup
-
-- :simple-apachejmeter:{ .lg .middle } **[Apache JMeter](JMeter/index.md)**
-
-  Performance testing from first test plan to distributed CI/CD runs
-
-- :simple-git:{ .lg .middle } **[Git & GitHub](GitHub/index.md)**
-
-  Version control basics, core commands and GitHub
-
-</div>
-
-### APIs & Identity
-
-<div class="grid cards" markdown>
-
-- :simple-googlecloud:{ .lg .middle } **[Apigee](Apigee/index.md)**
-
-  API management: proxies, policies, security, analytics, debugging
-
-- :simple-okta:{ .lg .middle } **[Okta](OKTA/index.md)**
-
-  Identity, SSO and MFA fundamentals
+    Cheat sheet, troubleshooting, interview questions
 
 </div>
